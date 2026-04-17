@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="itinera_primary">#6B4B63</color>
+    <color name="itinera_primary_dark">#252126</color>
+    <color name="itinera_background">#F6F1EB</color>
+    <color name="itinera_splash">#FBF7F2</color>
+</resources>
